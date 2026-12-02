@@ -1,0 +1,296 @@
+@charset "UTF-8";
+
+/* ベース設定（16px基準・余白を活かしたモノトーン設計） */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2b2b2b;
+  background-color: #ffffff;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  color: #2b2b2b;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.65;
+}
+
+/* コンテナ（W1920pxでも左右に美しい余白が残る幅設定） */
+.container {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ヘッダー */
+.site-header {
+  position: sticky;
+  top: 0;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #eeeeee;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.studio-logo {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.12em;
+}
+
+.site-nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+/* ヒーローエリア */
+.hero {
+  padding: 80px 0 90px;
+  text-align: center;
+  background: linear-gradient(180deg, #f7f8f9 0%, #ffffff 100%);
+}
+
+.hero-visual-placeholder {
+  width: 100%;
+  max-width: 480px;
+  height: 240px;
+  margin: 0 auto 40px;
+  background-color: #eceeef;
+  border: 1px solid #e0e3e5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+.game-title {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.game-title-en {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  letter-spacing: 0.08em;
+  margin-top: 6px;
+}
+
+.catchcopy {
+  font-size: 16px;
+  color: #444444;
+  margin-bottom: 36px;
+}
+
+.store-badge-coming-soon {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #2b2b2b;
+  border-radius: 6px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #2b2b2b;
+  background-color: #ffffff;
+}
+
+/* 共通セクション */
+.section {
+  padding: 84px 0;
+}
+
+.section-gray {
+  background-color: #f8f9fa;
+  border-top: 1px solid #eeeeee;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-lead {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+/* ゲーム紹介・スクリーンショット */
+.about-text {
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+.about-text p + p {
+  margin-top: 16px;
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.screenshot-placeholder {
+  aspect-ratio: 9 / 19.5;
+  background-color: #f0f1f3;
+  border: 1px solid #e2e4e7;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888888;
+  font-size: 13px;
+}
+
+/* サポート */
+.support-action {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background-color: #2b2b2b;
+  color: #ffffff;
+  padding: 15px 36px;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.spec-box {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.spec-box p + p {
+  margin-top: 8px;
+}
+
+/* プライバシーポリシー */
+.privacy-content {
+  font-size: 15px;
+  color: #3a3a3a;
+}
+
+.privacy-content h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 32px;
+  margin-bottom: 12px;
+  color: #1f1f1f;
+}
+
+.privacy-content p + p {
+  margin-top: 12px;
+}
+
+.privacy-content ul {
+  margin-top: 12px;
+  padding-left: 20px;
+}
+
+.privacy-content a {
+  text-decoration: underline;
+}
+
+.privacy-date {
+  margin-top: 32px;
+  text-align: right;
+  font-size: 14px;
+  color: #666666;
+}
+
+/* フッター */
+.site-footer {
+  background-color: #26282a;
+  color: #d0d3d6;
+  text-align: center;
+  padding: 36px 24px;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+}
+
+/* スマホ対応（W390px前後） */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 20px;
+  }
+
+  .site-nav {
+    gap: 18px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 56px 0 64px;
+  }
+
+  .hero-visual-placeholder {
+    height: 180px;
+  }
+
+  .game-title {
+    font-size: 24px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .screenshots-grid {
+    grid-template-columns: 1fr;
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .btn-primary {
+    width: 100%;
+    text-align: center;
+    padding: 15px 20px;
+  }
+}
