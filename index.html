@@ -5,6 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>君と空白の部屋 / You and the Blank Room | STUDIO KUDZILLA</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* スクリーンショット4枚並び用の調整 */
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 48px;
+    }
+    .screenshots-grid img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    }
+    @media (max-width: 768px) {
+      .screenshots-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -57,16 +79,17 @@
           暗闇に浮かぶ小さな光に触れると“右眼”を手に入れました。<br>
           どこかで声が聞こえます。「起きろ」と。<br>
           何もない「部屋」を行き来しながら、失われた「ボク」を1つずつ取り戻していく物語。<br>
-          問われる「選択」と、蘇る断片的な記憶の先の結末を、<br>
+          問われる「選択」と、蘇る断片的な「記憶」の先の結末を、<br>
           是非その目でお確かめください。
         </p>
       </div>
 
-      <!-- スクリーンショット（縦画面3枚並び） -->
+      <!-- スクリーンショット（縦画面4枚並び） -->
       <div class="screenshots-grid">
-        <div class="screenshot-placeholder">Screenshot 1</div>
-        <div class="screenshot-placeholder">Screenshot 2</div>
-        <div class="screenshot-placeholder">Screenshot 3</div>
+        <img src="screen1.jpg" alt="君と空白の部屋 スクリーンショット1">
+        <img src="screen2.jpg" alt="君と空白の部屋 スクリーンショット2">
+        <img src="screen3.jpg" alt="君と空白の部屋 スクリーンショット3">
+        <img src="screen4.jpg" alt="君と空白の部屋 スクリーンショット4">
       </div>
     </div>
   </section>
@@ -76,12 +99,12 @@
     <div class="container">
       <h2 class="section-title">Support</h2>
       <p class="section-lead">
-        「君と空白の部屋」に関する不具合のご報告、ご意見・ご感想は下記のお問い合わせフォームよりお送りください。
+        「君と空白の部屋 / You and the Blank Room」に関する不具合のご報告、ご意見・ご感想は下記のお問い合わせフォームよりお送りください。
       </p>
 
       <div class="support-action">
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSedE8wNy8LRbl4iEBcDooRs-IQ4Bmdah6jIdIU47h6wF6S3tg/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer" class="btn-primary">
-          お問い合わせフォーム
+          お問い合わせフォームを開く
         </a>
       </div>
 
