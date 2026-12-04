@@ -6,11 +6,11 @@
   <title>君と空白の部屋 / You and the Blank Room | STUDIO KUDZILLA</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    /* スクリーンショット4枚並び用の調整（PC版：横4列） */
+    /* スクリーンショット基本設定 */
     .screenshots-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
+      gap: 28px;
       margin-top: 48px;
     }
     .screenshots-grid img {
@@ -21,7 +21,19 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
 
-    /* スマホ・狭い画面用：1つずつ縦に並べる */
+    /* PC版：画像を大きくし、間隔を広めに確保 */
+    @media (min-width: 769px) {
+      .screenshots-grid {
+        width: calc(100vw - 64px);
+        max-width: 1160px;
+        gap: 28px;
+        position: relative;
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+
+    /* スマホ・狭い画面用：1つずつ縦に並べる（そのまま維持） */
     @media (max-width: 768px) {
       .screenshots-grid {
         grid-template-columns: 1fr;
@@ -89,7 +101,7 @@
         </p>
       </div>
 
-      <!-- スクリーンショット（PC：横4列 / スマホ：縦1列） -->
+      <!-- スクリーンショット（PC：大きめ横4列 / スマホ：縦1列） -->
       <div class="screenshots-grid">
         <img src="screen1.jpg" alt="君と空白の部屋 スクリーンショット1">
         <img src="screen2.jpg" alt="君と空白の部屋 スクリーンショット2">
